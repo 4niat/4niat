@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou Tainá!
 
-<!--
-**4niat/4niat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo(a) ao meu repositório!  
+Aqui você vai encontrar meus primeiros passos no mundo da programação, especialmente com a linguagem **Java** ☕.
 
-Here are some ideas to get you started:
+Este espaço é dedicado aos meus estudos, desafios, anotações e pequenos projetos enquanto aprendo lógica de programação e me aprofundo na linguagem Java.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mim
+
+- 🎓 Iniciante em programação, com foco em desenvolvimento backend (Java).
+- 📘 Atualmente estudando: estruturas básicas, algoritmos e orientação a objetos.
+- 🎯 Objetivo: me tornar uma desenvolvedora capaz de criar soluções reais com código limpo e bem estruturado.
+
